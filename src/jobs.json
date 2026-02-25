@@ -1,0 +1,18 @@
+{
+  "jobs": [
+    {
+      "id": "38bd",
+      "title": "wilmar",
+      "type": "Remote",
+      "location": "ibague",
+      "description": "ajajajjajaj",
+      "salary": "$90K - 100K",
+      "company": {
+        "name": "sena",
+        "description": "sena lo mejor",
+        "contactEmail": "wrondonbarrero@gmail.com",
+        "contactPhone": "3133090910"
+      }
+    }
+  ]
+}
